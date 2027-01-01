@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Derleme ciktilari
+kutuphane
+*.exe
+*.o
+*.out
+
+# Editor
+.vscode/
